@@ -38,12 +38,5 @@ function little_sprout_enqueue_assets() {
 		$theme_version
 	);
 
-	wp_enqueue_script(
-		'little-sprout-storefront',
-		get_template_directory_uri() . '/assets/storefront.js',
-		array(),
-		$theme_version,
-		true
-	);
 }
 add_action( 'wp_enqueue_scripts', 'little_sprout_enqueue_assets' );

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 800" role="img" aria-labelledby="title">
+	<title id="title">Calm and Cozy Balm by Little Sprout</title>
+	<defs>
+		<linearGradient id="jar" x1="0" x2="1" y1="0" y2="1">
+			<stop offset="0" stop-color="#fffdf7"/>
+			<stop offset="1" stop-color="#e4e7db"/>
+		</linearGradient>
+		<filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+			<feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#344b3d" flood-opacity=".16"/>
+		</filter>
+	</defs>
+	<rect width="700" height="800" fill="#f2e8e1"/>
+	<circle cx="540" cy="165" r="105" fill="#f9f3eb" opacity=".76"/>
+	<path d="M97 608c32-54 66-75 111-69m-79 72c9-35 24-57 47-74" fill="none" stroke="#b89d89" stroke-linecap="round" stroke-width="7" opacity=".68"/>
+	<ellipse cx="350" cy="676" rx="188" ry="27" fill="#877b6c" opacity=".2"/>
+	<g filter="url(#shadow)">
+		<rect x="210" y="293" width="280" height="77" rx="22" fill="#365d4d"/>
+		<path d="M228 316h244" stroke="#7c9b85" stroke-linecap="round" stroke-width="7" opacity=".75"/>
+		<path d="M234 356h232l-17 260a48 48 0 0 1-48 45h-102a48 48 0 0 1-48-45Z" fill="url(#jar)"/>
+		<rect x="257" y="405" width="186" height="178" rx="8" fill="#f7f3e8"/>
+		<path d="M324 441c-10-19 4-33 15-38 12 7 20 21 11 36-6 9-18 15-26 16" fill="#b7c6ae"/>
+		<text x="350" y="481" fill="#365d4d" font-family="Georgia,serif" font-size="14" letter-spacing="2" text-anchor="middle">LITTLE SPROUT</text>
+		<text x="350" y="521" fill="#263b34" font-family="Georgia,serif" font-size="20" text-anchor="middle">calm &amp; cozy</text>
+		<text x="350" y="549" fill="#68766e" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.7" text-anchor="middle">EVERYDAY BALM</text>
+	</g>
+</svg>

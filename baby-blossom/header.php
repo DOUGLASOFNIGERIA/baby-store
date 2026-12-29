@@ -19,11 +19,15 @@
 		<?php else : ?>
 			<a href="<?php echo esc_url( home_url( '/#shop' ) ); ?>"><?php esc_html_e( 'Shop', 'little-sprout' ); ?></a>
 			<a href="<?php echo esc_url( home_url( '/#our-story' ) ); ?>"><?php esc_html_e( 'Our story', 'little-sprout' ); ?></a>
-			<a href="<?php echo esc_url( home_url( '/#newsletter' ) ); ?>"><?php esc_html_e( 'Journal', 'little-sprout' ); ?></a>
+			<a href="<?php echo esc_url( home_url( '/#care-note' ) ); ?>"><?php esc_html_e( 'Our approach', 'little-sprout' ); ?></a>
 		<?php endif; ?>
 	</nav>
-	<a class="bag-link" href="<?php echo esc_url( function_exists( 'wc_get_cart_url' ) ? wc_get_cart_url() : home_url( '/#shop' ) ); ?>">
-		<?php esc_html_e( 'Your bag', 'little-sprout' ); ?>
-		<span class="bag-count" data-bag-count aria-live="polite"><?php echo esc_html( function_exists( 'WC' ) && WC()->cart ? WC()->cart->get_cart_contents_count() : '0' ); ?></span>
-	</a>
+	<?php if ( function_exists( 'WC' ) && WC()->cart ) : ?>
+		<a class="bag-link" href="<?php echo esc_url( wc_get_cart_url() ); ?>">
+			<?php esc_html_e( 'Your bag', 'little-sprout' ); ?>
+			<span class="bag-count"><?php echo esc_html( WC()->cart->get_cart_contents_count() ); ?></span>
+		</a>
+	<?php else : ?>
+		<a class="button button-outline header-action" href="<?php echo esc_url( home_url( '/#shop' ) ); ?>"><?php esc_html_e( 'Shop essentials', 'little-sprout' ); ?></a>
+	<?php endif; ?>
 </header>
